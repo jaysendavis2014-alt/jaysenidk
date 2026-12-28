@@ -10,6 +10,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '9.5.1' }
       - run: gradle build --stacktrace
+        working-directory: minephone
       - uses: actions/upload-artifact@v4
-        with: { name: minephone-jar, path: build/libs/*.jar }
-      
+        with: { name: minephone-jar, path: minephone/build/libs/*.jar }
